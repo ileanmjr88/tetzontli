@@ -483,5 +483,3 @@ TEST(StateMachineTable, EveryRowIntoFaultCutsTheMotor) {
   }
   EXPECT_GT(fault_rows, 0u);
 }
-
-} // namespace
